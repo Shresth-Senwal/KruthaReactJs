@@ -19610,20 +19610,11 @@ function StaticMarkupPage({ html }) {
   }, undefined, false, undefined, this);
 }
 
-// src/assets/surya-bandaru.png
-var surya_bandaru_default = "./assets/surya-bandaru-6wc3b2vt.png";
-
-// src/assets/kg-rao.png
-var kg_rao_default = "./assets/kg-rao-a896kts7.png";
-
-// src/assets/srinivasu-b.png
-var srinivasu_b_default = "./assets/srinivasu-b-00dtz62f.png";
-
 // src/pages/desktop/about-desktop-page.tsx
 var jsx_dev_runtime2 = __toESM(require_jsx_dev_runtime(), 1);
-var suryaSrc = surya_bandaru_default;
-var kgRaoSrc = kg_rao_default;
-var srinivasuSrc = srinivasu_b_default;
+var suryaSrc = "/team/surya-bandaru.webp";
+var kgRaoSrc = "/team/kg-rao.webp";
+var srinivasuSrc = "/team/srinivasu-b.webp";
 var html = String.raw`
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden bg-background-light text-slate-900">
   <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/10 px-6 md:px-20 lg:px-40 py-4 bg-background-light/80 backdrop-blur-md sticky top-0 z-50">
@@ -20213,9 +20204,9 @@ function PressDesktopPage() {
 
 // src/pages/mobile/about-mobile-page.tsx
 var jsx_dev_runtime10 = __toESM(require_jsx_dev_runtime(), 1);
-var suryaSrc2 = surya_bandaru_default;
-var kgRaoSrc2 = kg_rao_default;
-var srinivasuSrc2 = srinivasu_b_default;
+var suryaSrc2 = "/team/surya-bandaru.webp";
+var kgRaoSrc2 = "/team/kg-rao.webp";
+var srinivasuSrc2 = "/team/srinivasu-b.webp";
 var html9 = String.raw`
 <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden bg-background-light font-display text-slate-900 antialiased">
   <header class="sticky top-0 z-50 flex items-center bg-background-light/80 backdrop-blur-md px-4 py-4 justify-between border-b border-primary/10"><a class="text-primary flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer" href="/m"><span class="material-symbols-outlined">arrow_back</span></a><h2 class="text-slate-900 text-lg font-bold leading-tight tracking-tight flex-1 text-center">About Us</h2><div class="flex w-10 items-center justify-end"><button class="flex items-center justify-center rounded-full size-10 hover:bg-primary/10 text-primary"><span class="material-symbols-outlined">share</span></button></div></header>

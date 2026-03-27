@@ -5,13 +5,9 @@
  */
 
 import { StaticMarkupPage } from "../../components/ui/static-markup-page";
-import suryaPhoto from "../../assets/surya-bandaru.png";
-import kgRaoPhoto from "../../assets/kg-rao.png";
-import srinivasuPhoto from "../../assets/srinivasu-b.png";
-
-const suryaSrc = suryaPhoto;
-const kgRaoSrc = kgRaoPhoto;
-const srinivasuSrc = srinivasuPhoto;
+const suryaSrc = "/team/surya-bandaru.webp";
+const kgRaoSrc = "/team/kg-rao.webp";
+const srinivasuSrc = "/team/srinivasu-b.webp";
 
 const html = String.raw`
 <div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden bg-background-light text-slate-900">
